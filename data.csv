@@ -1,0 +1,26 @@
+user_id,preferred_destination,age,budget,activity_level,trip_length,climate
+1,Paris,32,2500,3,7,temperate
+2,Bali,28,1800,4,10,tropical
+3,New York,45,2200,2,5,temperate
+4,Tokyo,30,2700,5,9,temperate
+5,Barcelona,34,2400,3,8,mediterranean
+6,Sydney,41,3000,4,12,temperate
+7,Cape Town,29,2100,4,10,mediterranean
+8,Rome,37,2300,2,6,mediterranean
+9,Reykjavik,33,2600,5,7,cold
+10,Vancouver,36,2000,3,6,temperate
+11,Lisbon,26,1900,3,8,mediterranean
+12,Bangkok,31,1700,4,9,tropical
+13,Paris,39,2500,2,7,temperate
+14,Bali,27,1850,5,11,tropical
+15,New York,44,2150,2,5,temperate
+16,Tokyo,35,2750,4,8,temperate
+17,Barcelona,30,2350,3,9,mediterranean
+18,Sydney,42,3100,4,13,temperate
+19,Cape Town,33,2050,5,9,mediterranean
+20,Rome,38,2250,2,7,mediterranean
+21,Reykjavik,31,2650,5,8,cold
+22,Vancouver,29,1950,3,7,temperate
+23,Lisbon,27,1850,3,9,mediterranean
+24,Bangkok,34,1750,4,10,tropical
+
